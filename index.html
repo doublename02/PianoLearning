@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#faf9f6">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="style.css">
+  <title>琴阶 PianoStep · 从零开始学钢琴</title>
+</head>
+<body>
+  <header><div class="wrap bar">
+    <a href="#home" class="brand"><img src="logo.svg" alt="" width="38" height="38">琴阶 <span>PianoStep</span></a>
+    <nav aria-label="主导航"></nav>
+    <div class="tools"><button id="github" class="outline"></button><button class="icon" id="settings" title="练习设置" aria-label="练习设置"></button></div>
+  </div></header>
+  <main class="wrap">
+    <div id="top"></div>
+    <section id="instrument" class="panel"></section>
+    <div id="below"></div>
+  </main>
+  <dialog id="dialog"></dialog>
+  <div id="toast" role="status"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
